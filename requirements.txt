@@ -1,0 +1,3 @@
+# Offline demo and tests need only the Python standard library.
+# Optional, only for real voice mode (Whisper STT + OpenAI TTS):
+# openai>=1.0
